@@ -44,7 +44,7 @@
     "react-native-url-polyfill": "4.0.0",
     "react-native-web": "^0.21.4",
     "react-native-webview": "14.0.1",
-    "react-native-worklets": "0.13.0"
+    "react-native-worklets": "0.14.1"
   },
   "devDependencies": {
     "@tesseract.js-data/eng": "1.0.0",
